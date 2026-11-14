@@ -92,7 +92,7 @@
   "Workshop-programming-workshop.md": "b25e8a947c3fe4a6060ec369d53a9aa9f4a436856cb8ab9989ee6f7dff3e5b1b",
   "Workshop-security-foundations.md": "cb3fe2bee32dc169a84d4d8f95e71cbd49768e16b42d42ef62110b242a2e9d8c",
   "Workshop-systems-workshop.md": "4f4fdcac9f89df856c0fed4568e4b67ad408b2afc9011f0efe772422ed620df9",
-  "_Sidebar.md": "1ccad65244e54f40e6276f1370a4bacf9114ee08074145e07413947bdb53b921",
+  "_Sidebar.md": "e6c1228852ad1d4b2e50132a58550c12bcf9404cf90d35a6e73d4097fd95a6a1",
   "a-plus.md": "bb25671a5591681d44f1b4d9474b0a6c8fd550e6b726e79bc3ea00a3de2d95b8",
   "aws-clf.md": "3b019fc1d0d82f1a3b290e02b11f25812b192acd64a59445082a515a3c5f7d29",
   "aws-saa.md": "7541af92d061a64000d9d2d1064c6be44f9d90eaec822d4eea66dec6b7877f51",
@@ -205,5 +205,7 @@
   "shared-delivery-recovery.md": "610db5b3b6371d8d42bc856ea5e6cd21d479ddefb5b6811b2a6071324924df46",
   "shared-delivery-revision-tests.md": "7a1c82e98f1bf5bff615382946b057c4f611f23919de155346ead4a2c095b9da",
   "shared-delivery-snapshots.md": "b467dcb99e57dd7380c068845a8997864862c1314b41295e97077d8df519b783",
-  "shared-delivery-staging.md": "cea914a56c7eade58c9d5349716be0430f307d477a26f506195ff040c02fcfeb"
+  "shared-delivery-staging.md": "cea914a56c7eade58c9d5349716be0430f307d477a26f506195ff040c02fcfeb",
+  "Engineering-Windows-PC-Optimization.md": "e3e6892e2bfc3a7e768c588cf6bbebe21323b33e9e7ab1bbaa182e63ac1292af",
+  "Engineering-Windows-Utilities-and-Creation-Tools.md": "0ca964ff696d37777a6a5520c0742ab780454963d091a652c2272a9b6cd6bc20"
 }
