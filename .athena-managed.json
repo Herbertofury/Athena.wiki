@@ -195,5 +195,6 @@
   "shared-troubleshooting.md": "35699c11ddbf7ad2708e47ed0942ff74b01a5b80156a9f87d9ccaa91628a9793",
   "shared-web.md": "ce2470326b8301a7e2e5f9e678539980d2e8491d2debd96082cdcd09ecd4eb82",
   "shared-wireless.md": "8b6be3a935399674618bc1356337aebdd55ecf5ca543a8b57464eb82d9c670b8",
-  "terraform.md": "e456821b8bc2044a401d803de88f9906d5511584b5b57d469ac6a311eb9769c4"
+  "terraform.md": "e456821b8bc2044a401d803de88f9906d5511584b5b57d469ac6a311eb9769c4",
+  "Engineering-Developer-Cleanup-and-Agent-Hygiene.md": "46d7096abf631024fee731d20d5dc618904f343aa5d902adf17a7c853fe3c2d3"
 }
