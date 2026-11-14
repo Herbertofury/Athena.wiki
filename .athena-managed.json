@@ -83,7 +83,7 @@
   "Engineering-Testing-and-Releases.md": "c20c2cfd5b92b91771ca2a6dc85306d2da834049410026ad38e77301feea4d1d",
   "Engineering-Web-and-Security.md": "5ec1e549e407aec7793b34f6834c299cd96a09370695a21f748815c9cecb1ffe",
   "Engineering-Worker-Startup-and-Transport.md": "d3d181e5cfed3639421ef3e94c21aebdd5b8f0c789c04f0a1c4935c4cd828b66",
-  "Home.md": "581286124642ee9eedce3ae7d24712ac2a8bd00c58f0e6fe8ec856df0b1d4954",
+  "Home.md": "05b769d6f64fe640c733c4df208195faf5cf8d95fc4813c8907ab053739aa9af",
   "Knowledge-Map.md": "02b46614f64a2e52e696df7a41312d16be6c9d4a6c11eee4145a65bfcda11212",
   "Packet-Trail.md": "41b6f578da03a528b782f7b614edbb65c28f757552413c8c625bfbc2970f7f95",
   "Unified-Athena.md": "9dd68e2df00eef317c805a36e67a5d4e13258e44beb612f296fa74d35e732bc4",
@@ -92,7 +92,7 @@
   "Workshop-programming-workshop.md": "b25e8a947c3fe4a6060ec369d53a9aa9f4a436856cb8ab9989ee6f7dff3e5b1b",
   "Workshop-security-foundations.md": "cb3fe2bee32dc169a84d4d8f95e71cbd49768e16b42d42ef62110b242a2e9d8c",
   "Workshop-systems-workshop.md": "4f4fdcac9f89df856c0fed4568e4b67ad408b2afc9011f0efe772422ed620df9",
-  "_Sidebar.md": "add777d3c2a3f30d4979f61bec8a12603e2e1ef1e71763f98ea08a3f125c2bb7",
+  "_Sidebar.md": "1ccad65244e54f40e6276f1370a4bacf9114ee08074145e07413947bdb53b921",
   "a-plus.md": "bb25671a5591681d44f1b4d9474b0a6c8fd550e6b726e79bc3ea00a3de2d95b8",
   "aws-clf.md": "3b019fc1d0d82f1a3b290e02b11f25812b192acd64a59445082a515a3c5f7d29",
   "aws-saa.md": "7541af92d061a64000d9d2d1064c6be44f9d90eaec822d4eea66dec6b7877f51",
@@ -196,5 +196,14 @@
   "shared-web.md": "ce2470326b8301a7e2e5f9e678539980d2e8491d2debd96082cdcd09ecd4eb82",
   "shared-wireless.md": "8b6be3a935399674618bc1356337aebdd55ecf5ca543a8b57464eb82d9c670b8",
   "terraform.md": "e456821b8bc2044a401d803de88f9906d5511584b5b57d469ac6a311eb9769c4",
-  "Engineering-Developer-Cleanup-and-Agent-Hygiene.md": "46d7096abf631024fee731d20d5dc618904f343aa5d902adf17a7c853fe3c2d3"
+  "Engineering-Developer-Cleanup-and-Agent-Hygiene.md": "46d7096abf631024fee731d20d5dc618904f343aa5d902adf17a7c853fe3c2d3",
+  "Workshop-delivery-workshop.md": "75fb21728a061fb10cae48e99478ce0495e0b89751a8f3788065798953a219d3",
+  "shared-delivery-branches.md": "6f6703cd770afc9d5aee4d1f00334142dac57c1e81dede9dc496f6fa033f6a90",
+  "shared-delivery-capstone.md": "9aa7e780306565abf113022779ea60ed9f2532a9c33cb0de3e9d739f6f05b000",
+  "shared-delivery-conflicts.md": "460f857d8a15657e4e4dc006e3a52cb710544d9b646272b839bdff507207e478",
+  "shared-delivery-provenance.md": "bc61fa98d5ae0772450be6f9f40ae9753c98377f6e6721a087df79e2645e41f2",
+  "shared-delivery-recovery.md": "610db5b3b6371d8d42bc856ea5e6cd21d479ddefb5b6811b2a6071324924df46",
+  "shared-delivery-revision-tests.md": "7a1c82e98f1bf5bff615382946b057c4f611f23919de155346ead4a2c095b9da",
+  "shared-delivery-snapshots.md": "b467dcb99e57dd7380c068845a8997864862c1314b41295e97077d8df519b783",
+  "shared-delivery-staging.md": "cea914a56c7eade58c9d5349716be0430f307d477a26f506195ff040c02fcfeb"
 }
