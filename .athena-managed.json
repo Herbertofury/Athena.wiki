@@ -83,16 +83,16 @@
   "Engineering-Testing-and-Releases.md": "c20c2cfd5b92b91771ca2a6dc85306d2da834049410026ad38e77301feea4d1d",
   "Engineering-Web-and-Security.md": "5ec1e549e407aec7793b34f6834c299cd96a09370695a21f748815c9cecb1ffe",
   "Engineering-Worker-Startup-and-Transport.md": "d3d181e5cfed3639421ef3e94c21aebdd5b8f0c789c04f0a1c4935c4cd828b66",
-  "Home.md": "05b769d6f64fe640c733c4df208195faf5cf8d95fc4813c8907ab053739aa9af",
+  "Home.md": "46b13fae3ca15e2732475655c19c909454da2306e2bb0a2a2559f8aaa5c3740a",
   "Knowledge-Map.md": "02b46614f64a2e52e696df7a41312d16be6c9d4a6c11eee4145a65bfcda11212",
   "Packet-Trail.md": "41b6f578da03a528b782f7b614edbb65c28f757552413c8c625bfbc2970f7f95",
-  "Unified-Athena.md": "9dd68e2df00eef317c805a36e67a5d4e13258e44beb612f296fa74d35e732bc4",
+  "Unified-Athena.md": "94f0a760b6de20a393f756f01963ceb6410e722caa79309f89d7a94ef5f38139",
   "Workshop-cloud-workshop.md": "9a6ccc2c1b2e9f04d95c295be655013de0c571e33cc5f641d41f13689db650da",
   "Workshop-data-workshop.md": "fe34675cc0086fe3ca528f9bd87741c30d0791e78793958904a2b8992d791f4f",
   "Workshop-programming-workshop.md": "b25e8a947c3fe4a6060ec369d53a9aa9f4a436856cb8ab9989ee6f7dff3e5b1b",
   "Workshop-security-foundations.md": "cb3fe2bee32dc169a84d4d8f95e71cbd49768e16b42d42ef62110b242a2e9d8c",
   "Workshop-systems-workshop.md": "4f4fdcac9f89df856c0fed4568e4b67ad408b2afc9011f0efe772422ed620df9",
-  "_Sidebar.md": "e6c1228852ad1d4b2e50132a58550c12bcf9404cf90d35a6e73d4097fd95a6a1",
+  "_Sidebar.md": "f2bdaf098c617bdaf624aac4dd3d4f4de380d1220590ab5e2b8759f714eee557",
   "a-plus.md": "bb25671a5591681d44f1b4d9474b0a6c8fd550e6b726e79bc3ea00a3de2d95b8",
   "aws-clf.md": "3b019fc1d0d82f1a3b290e02b11f25812b192acd64a59445082a515a3c5f7d29",
   "aws-saa.md": "7541af92d061a64000d9d2d1064c6be44f9d90eaec822d4eea66dec6b7877f51",
@@ -207,5 +207,6 @@
   "shared-delivery-snapshots.md": "b467dcb99e57dd7380c068845a8997864862c1314b41295e97077d8df519b783",
   "shared-delivery-staging.md": "cea914a56c7eade58c9d5349716be0430f307d477a26f506195ff040c02fcfeb",
   "Engineering-Windows-PC-Optimization.md": "e3e6892e2bfc3a7e768c588cf6bbebe21323b33e9e7ab1bbaa182e63ac1292af",
-  "Engineering-Windows-Utilities-and-Creation-Tools.md": "b4f3edbc0f8d0916474ae9535078571ad4450d798a0c3f9b40bec14871f5ffe8"
+  "Engineering-Windows-Utilities-and-Creation-Tools.md": "b4f3edbc0f8d0916474ae9535078571ad4450d798a0c3f9b40bec14871f5ffe8",
+  "Athena-Vision.md": "1dd8c9526ddd5c4e27b9a48020e20ed659ce77ba76bb182ee5f362b57b7ca4b6"
 }
