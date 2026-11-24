@@ -58,17 +58,17 @@
   "Engineering-Game-Adapters-Skyrim-SE.md": "abaf3af7924ca110e6147da28133de3c848c822c04ee10456074967a4cfc653f",
   "Engineering-Game-Assets-and-Animation.md": "fcc3998e4e1ef5e9c137d92fd28272ae762ed313e28ad06fb78e595315bd3698",
   "Engineering-Game-Community-Adapters.md": "31a3e73ca1cfc809b07c7abd1efed8d56ed101f6d2f415c09ad5d5471780005f",
-  "Engineering-Home.md": "0f888898f633de84e59e70ed13782baef091e5de099606d8eade536bad87dcb2",
+  "Engineering-Home.md": "6fcc0b15bebc8d79357d8bbba94543247a19064c3409779bc99bcdc4e5b867c7",
   "Engineering-Mod-Development.md": "f3e5a965d7afaf8efbc59a1a7f59cb0a3d425dc0814d22029f6d9a43f2338989",
   "Engineering-Mod-Host-Adapters.md": "cd49bafecc9e0bea729f2ccc70465f0fe901cdcf927325f10b94625c8ca7ea7c",
-  "Engineering-Navigation.md": "a289802640455c4d38ba54198aa8a5b9acce353d8a3beab3fd5e7cfd71523aa1",
+  "Engineering-Navigation.md": "029374facd0e6a4c51c56d088897d4f9aab712b32eea7040812f81cc110941c2",
   "Engineering-Paid-Platform-Adapters.md": "a17210d93c873af3296f0a8dd67b7fed38b3ab6982b30350c63abd94c2fed780",
   "Engineering-Performance-Engineering.md": "0ffaa9a4333b728ebc37a123146b5d2290c34e444ac884e1a9a311660d22343d",
   "Engineering-Ranked-Recommendations.md": "80421421134137d7094ef47d3adb44a55a0485397d0d1eea0e1923121e90d432",
   "Engineering-Regional-Platform-Adapters.md": "8a114cb471a8a630d5ffee3d53b71b97b8e9a142d8a1219e2e5aeb128511cf87",
   "Engineering-Research-Community.md": "3960c1feec59b1bd21800cacf9440c7e37418873e0a6790dcada4006be1a2dc8",
   "Engineering-Research-Explorer.md": "7572f3ef7755beaddb2932c85d2aab8bf836f26281824515123cac1ec3b99040",
-  "Engineering-Research-Library.md": "f1f69864a86e43bc79519c86bde34fb7d03c490dbeff03c4d7f2e166e632b1b8",
+  "Engineering-Research-Library.md": "466257a32290bf2c98cb8db44de93656ffc381862c357e68234522e6e6e3bb7c",
   "Engineering-Research-Method.md": "123630bb9c8cfc2b56b1cfb72c8a30b5628883fdfb68a16d6de7e50419d6851d",
   "Engineering-Research-Radar-2026.md": "527c19ec40c28933703103ec6a135322f33c9d2584a3799be3fa4bcec809bded",
   "Engineering-Research-Roadmap.md": "b7fc79827dd43aabcef3ec473c71a040261ccc90ace83947e7268503176e4824",
@@ -223,5 +223,6 @@
   "Software-Science.md": "49ccfe27fd214decaceedb86161b4270229b5fbdd72f7dc7fea16b42deae2aa8",
   "Software-Security.md": "cff25a463e58a0e3b2d90bc246870e3651e915be2db6c3fbc1e587ad2383cca9",
   "Software-System.md": "069f3423ba4a2a1c1a8729e4da5cef2b8dabbc6697c6927ba0aa5e1d7072854a",
-  "Engineering-Documentation-Closeout.md": "5b485d050604be6e86a19f9a13c01a2bbc2216d483ade68fce76e30803a8e924"
+  "Engineering-Documentation-Closeout.md": "5b485d050604be6e86a19f9a13c01a2bbc2216d483ade68fce76e30803a8e924",
+  "Engineering-Frontier-Research-2026-11-24.md": "3cb3e8792e44c14bb41a155edcbcd7af716921eb3b96cc519c5f4a4f1385d4d6"
 }
