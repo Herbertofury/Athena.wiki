@@ -58,10 +58,10 @@
   "Engineering-Game-Adapters-Skyrim-SE.md": "abaf3af7924ca110e6147da28133de3c848c822c04ee10456074967a4cfc653f",
   "Engineering-Game-Assets-and-Animation.md": "fcc3998e4e1ef5e9c137d92fd28272ae762ed313e28ad06fb78e595315bd3698",
   "Engineering-Game-Community-Adapters.md": "31a3e73ca1cfc809b07c7abd1efed8d56ed101f6d2f415c09ad5d5471780005f",
-  "Engineering-Home.md": "2cfb276311834cfe13d317ef7833ee91243e6a3801a3131b757ec5fe32f161a1",
+  "Engineering-Home.md": "3b0fc9106450e99a49a19aa08ba7185375abe198c0d305fa5c5583f1a32a4cda",
   "Engineering-Mod-Development.md": "f3e5a965d7afaf8efbc59a1a7f59cb0a3d425dc0814d22029f6d9a43f2338989",
   "Engineering-Mod-Host-Adapters.md": "cd49bafecc9e0bea729f2ccc70465f0fe901cdcf927325f10b94625c8ca7ea7c",
-  "Engineering-Navigation.md": "3c763416ff27fe5220d7c7add6dfea4531154abdb3c3a47ee28e407350d10ee3",
+  "Engineering-Navigation.md": "b6453ac5897e1170b313a5cb940c44d55c3696d2b3ad114133993c65de199459",
   "Engineering-Paid-Platform-Adapters.md": "a17210d93c873af3296f0a8dd67b7fed38b3ab6982b30350c63abd94c2fed780",
   "Engineering-Performance-Engineering.md": "0ffaa9a4333b728ebc37a123146b5d2290c34e444ac884e1a9a311660d22343d",
   "Engineering-Ranked-Recommendations.md": "80421421134137d7094ef47d3adb44a55a0485397d0d1eea0e1923121e90d432",
@@ -225,5 +225,6 @@
   "Software-System.md": "069f3423ba4a2a1c1a8729e4da5cef2b8dabbc6697c6927ba0aa5e1d7072854a",
   "Engineering-Documentation-Closeout.md": "74ce82171b1d1a96391a18113689121f9d5b903d858d199288a45379981f922a",
   "Engineering-Frontier-Research-2026-11-24.md": "3cb3e8792e44c14bb41a155edcbcd7af716921eb3b96cc519c5f4a4f1385d4d6",
-  "Engineering-Portfolio-Alignment.md": "394bfb6deb2427ab28250ed7445fe1fd102d0cf1e9b7a376cc888bad0fcff47c"
+  "Engineering-Portfolio-Alignment.md": "394bfb6deb2427ab28250ed7445fe1fd102d0cf1e9b7a376cc888bad0fcff47c",
+  "Engineering-Game-Systems-Exchange.md": "848737e601267689ce09f991f4a92abe82a1d425cc4fe6629a816483451f15f4"
 }
