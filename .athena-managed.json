@@ -83,7 +83,7 @@
   "Engineering-Testing-and-Releases.md": "253425a712a45b0fc6cd91a7093af1c6e17da38f115a95dc3d7d4858ee4c5867",
   "Engineering-Web-and-Security.md": "5ec1e549e407aec7793b34f6834c299cd96a09370695a21f748815c9cecb1ffe",
   "Engineering-Worker-Startup-and-Transport.md": "d53520a8e4f9f63d607ab84febcbc8729f57e92ed837eef91be6144b1a53218f",
-  "Home.md": "6e575b359fc558d2aca8b16468054509da7a47f23ac30b5ded4649f5f2552a72",
+  "Home.md": "bb91077461b0016a68c12b5e2082037bf1d6dfbaa027cbcc23a88049f2f87d19",
   "Knowledge-Map.md": "02b46614f64a2e52e696df7a41312d16be6c9d4a6c11eee4145a65bfcda11212",
   "Packet-Trail.md": "41b6f578da03a528b782f7b614edbb65c28f757552413c8c625bfbc2970f7f95",
   "Unified-Athena.md": "94f0a760b6de20a393f756f01963ceb6410e722caa79309f89d7a94ef5f38139",
@@ -92,7 +92,7 @@
   "Workshop-programming-workshop.md": "b25e8a947c3fe4a6060ec369d53a9aa9f4a436856cb8ab9989ee6f7dff3e5b1b",
   "Workshop-security-foundations.md": "cb3fe2bee32dc169a84d4d8f95e71cbd49768e16b42d42ef62110b242a2e9d8c",
   "Workshop-systems-workshop.md": "4f4fdcac9f89df856c0fed4568e4b67ad408b2afc9011f0efe772422ed620df9",
-  "_Sidebar.md": "e0748ce8ea091e719fb029991339c48e254dc6929947ef96437346af359b0515",
+  "_Sidebar.md": "e1d8213a2582aad70f6e87a1315972fcb92fca4671dff8182d41e92f39d7ec25",
   "a-plus.md": "bb25671a5591681d44f1b4d9474b0a6c8fd550e6b726e79bc3ea00a3de2d95b8",
   "aws-clf.md": "3b019fc1d0d82f1a3b290e02b11f25812b192acd64a59445082a515a3c5f7d29",
   "aws-saa.md": "7541af92d061a64000d9d2d1064c6be44f9d90eaec822d4eea66dec6b7877f51",
@@ -222,5 +222,6 @@
   "Software-Productivity.md": "80feeb57e844e0d5315e22a7b28685827ef135edf9f1869173e3c9376e2c4c91",
   "Software-Science.md": "49ccfe27fd214decaceedb86161b4270229b5fbdd72f7dc7fea16b42deae2aa8",
   "Software-Security.md": "cff25a463e58a0e3b2d90bc246870e3651e915be2db6c3fbc1e587ad2383cca9",
-  "Software-System.md": "069f3423ba4a2a1c1a8729e4da5cef2b8dabbc6697c6927ba0aa5e1d7072854a"
+  "Software-System.md": "069f3423ba4a2a1c1a8729e4da5cef2b8dabbc6697c6927ba0aa5e1d7072854a",
+  "Engineering-Documentation-Closeout.md": "5b485d050604be6e86a19f9a13c01a2bbc2216d483ade68fce76e30803a8e924"
 }
