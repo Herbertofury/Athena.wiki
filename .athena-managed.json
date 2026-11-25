@@ -58,7 +58,7 @@
   "Engineering-Game-Adapters-Skyrim-SE.md": "abaf3af7924ca110e6147da28133de3c848c822c04ee10456074967a4cfc653f",
   "Engineering-Game-Assets-and-Animation.md": "fcc3998e4e1ef5e9c137d92fd28272ae762ed313e28ad06fb78e595315bd3698",
   "Engineering-Game-Community-Adapters.md": "31a3e73ca1cfc809b07c7abd1efed8d56ed101f6d2f415c09ad5d5471780005f",
-  "Engineering-Home.md": "ce87c23830a4d982143b0db57d8e3a1a1290196df71529888301dd48d7fda4a7",
+  "Engineering-Home.md": "041aa1f1654ebad2ddea68a8e0dd26ae7d47d0adbf8544911b6b14fb030ac3b8",
   "Engineering-Mod-Development.md": "f3e5a965d7afaf8efbc59a1a7f59cb0a3d425dc0814d22029f6d9a43f2338989",
   "Engineering-Mod-Host-Adapters.md": "cd49bafecc9e0bea729f2ccc70465f0fe901cdcf927325f10b94625c8ca7ea7c",
   "Engineering-Navigation.md": "4844ce3d08f1e6a65f62001f736ca7827e8c71c50053113e8cdfa9b1f06d72f9",
@@ -227,5 +227,6 @@
   "Engineering-Frontier-Research-2026-11-24.md": "3cb3e8792e44c14bb41a155edcbcd7af716921eb3b96cc519c5f4a4f1385d4d6",
   "Engineering-Portfolio-Alignment.md": "394bfb6deb2427ab28250ed7445fe1fd102d0cf1e9b7a376cc888bad0fcff47c",
   "Engineering-Game-Systems-Exchange.md": "a8d07555b8749cc480f06546098456656b5f4fd7fc2433a20aac50600d80db0c",
-  "Engineering-Engine-Foundry.md": "e6b8904c08d92e1ae3b9de4debfae6cd1b61f7c635fef7219a6a74a90e3d0a08"
+  "Engineering-Engine-Foundry.md": "e6b8904c08d92e1ae3b9de4debfae6cd1b61f7c635fef7219a6a74a90e3d0a08",
+  "Engineering-Windows-Endpoint-Security.md": "ba7f5950612392a83b75ec63da1e0a2daab13321840437566bf21851d38922db"
 }
