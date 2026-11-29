@@ -83,7 +83,7 @@
   "Engineering-Testing-and-Releases.md": "253425a712a45b0fc6cd91a7093af1c6e17da38f115a95dc3d7d4858ee4c5867",
   "Engineering-Web-and-Security.md": "5ec1e549e407aec7793b34f6834c299cd96a09370695a21f748815c9cecb1ffe",
   "Engineering-Worker-Startup-and-Transport.md": "d53520a8e4f9f63d607ab84febcbc8729f57e92ed837eef91be6144b1a53218f",
-  "Home.md": "ebb333c4d3336efa7f6a61a3d7af48753d9d72c11d0e3990633400ccf64955df",
+  "Home.md": "f99c2783f3fae4e9ec57efab90216180b3f5592888c80e1a352b6fdd082109cb",
   "Knowledge-Map.md": "02b46614f64a2e52e696df7a41312d16be6c9d4a6c11eee4145a65bfcda11212",
   "Packet-Trail.md": "41b6f578da03a528b782f7b614edbb65c28f757552413c8c625bfbc2970f7f95",
   "Unified-Athena.md": "94f0a760b6de20a393f756f01963ceb6410e722caa79309f89d7a94ef5f38139",
@@ -228,5 +228,6 @@
   "Engineering-Portfolio-Alignment.md": "394bfb6deb2427ab28250ed7445fe1fd102d0cf1e9b7a376cc888bad0fcff47c",
   "Engineering-Game-Systems-Exchange.md": "a8d07555b8749cc480f06546098456656b5f4fd7fc2433a20aac50600d80db0c",
   "Engineering-Engine-Foundry.md": "e6b8904c08d92e1ae3b9de4debfae6cd1b61f7c635fef7219a6a74a90e3d0a08",
-  "Engineering-Windows-Endpoint-Security.md": "ba7f5950612392a83b75ec63da1e0a2daab13321840437566bf21851d38922db"
+  "Engineering-Windows-Endpoint-Security.md": "ba7f5950612392a83b75ec63da1e0a2daab13321840437566bf21851d38922db",
+  "StorageGuard.md": "3d965b9d442d3ba393fb4f7bf6133454cf61dee4ebd9ee64a77b7733d766228b"
 }
